@@ -1,12 +1,16 @@
 {
-  "id": "2026-11-26-welcome",
-  "enabled": false,
+  "id": "disclaimer-20261130v1",
+  "enabled": true,
   "mode": "once_per_version",
   "mandatory": false,
   "countdown": 0,
-  "min_version": "1.2.0",
-  "title": "使用提示",
-  "body": "本工具用于修复安装范围。修复前会自动完整备份，可在「修复历史」中随时还原。",
-  "link_text": "了解更多",
-  "link_url": "https://www.DovisLiu.cn"
+  "buttons": [
+    {"text": "不同意", "action": "exit"},
+    {"text": "同意", "action": "close"}
+  ],
+  "min_version": "1.2.1",
+  "title": "重要声明",
+  "body": "本工具用于修复内网软件白名单识别，避免因管控断网。\n使用本工具带来的风险由使用者自行承担，开发者不对使用本工具造成的任何结果承担责任。\n点击「同意」视为同意接受本声明并继续使用，点击「不同意」将退出程序。",
+  "link_text": "",
+  "link_url": ""
 }
